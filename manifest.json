@@ -1,0 +1,10 @@
+{
+  "name": "Auto Lights",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "Eryn Rolls Dice",
+  "description": "Turns map lights on near tokens with vision, and off everywhere else.",
+  "icon": "https://erynrollsdice.github.io/auto-lights/icon.svg",
+  "background_url": "https://erynrollsdice.github.io/auto-lights/background.html",
+  "action": { "title": "Auto Lights", "icon": "https://erynrollsdice.github.io/auto-lights/icon.svg", "popover": "https://erynrollsdice.github.io/auto-lights/popup.html", "width": 260, "height": 150 }
+}
