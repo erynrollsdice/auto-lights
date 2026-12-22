@@ -1,6 +1,6 @@
 {
   "name": "Auto Lights",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "manifest_version": 1,
   "author": "Eryn Rolls Dice",
   "description": "Turns map lights on near tokens with vision, and off everywhere else.",
